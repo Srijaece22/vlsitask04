@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (T08: reset=0 enable=1 a=1 b=1),y=1,y=1,PASS,sim/sim_log.txt row T08 @75 ns; output/waveform.png
+T02,Missing or empty input (S01 in simulator: input_b=x; S02 in checker: input_b blank),Simulator output y=x (not silently 0/1); checker rejects blank field,Simulator y=x; checker: REJECT: input_b is empty/missing,PASS,sim/sim_log.txt row S01; run_checks.py console output
+T03,Constraint violation (reset=1 must override: T16 reset=1 enable=1 a=1 b=1; plus non-binary input_a=2),y=0 under reset; value 2 rejected,T16 y=0; checker: REJECT: input_a='2' is not 0/1,PASS,sim/sim_log.txt row T16 @155 ns; run_checks.py console output

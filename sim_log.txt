@@ -1,0 +1,21 @@
+VCD info: dumpfile sim/waves.vcd opened for output.
+time_ns,case,reset,enable,input_a,input_b,expected,observed,result
+5,T01,0,0,0,0,0,0,PASS
+15,T02,0,0,0,1,0,0,PASS
+25,T03,0,0,1,0,0,0,PASS
+35,T04,0,0,1,1,0,0,PASS
+45,T05,0,1,0,0,0,0,PASS
+55,T06,0,1,0,1,0,0,PASS
+65,T07,0,1,1,0,0,0,PASS
+75,T08,0,1,1,1,1,1,PASS
+85,T09,1,0,0,0,0,0,PASS
+95,T10,1,0,0,1,0,0,PASS
+105,T11,1,0,1,0,0,0,PASS
+115,T12,1,0,1,1,0,0,PASS
+125,T13,1,1,0,0,0,0,PASS
+135,T14,1,1,0,1,0,0,PASS
+145,T15,1,1,1,0,0,0,PASS
+155,T16,1,1,1,1,0,0,PASS
+165,S01,0,1,1,x,x,x,PASS
+TOTAL_ERRORS=0
+tb/tb_and_ctrl.v:30: $finish called at 170000 (1ps)
